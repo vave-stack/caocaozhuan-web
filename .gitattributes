@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.mp3 binary
+*.wav binary
+dist/assets/*.js linguist-generated=true
+dist/assets/terrain.json linguist-generated=true

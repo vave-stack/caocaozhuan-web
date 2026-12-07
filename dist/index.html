@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="使用简体中文硬盘版原版数据制作的《三国志曹操传》网页序章。" />
+    <title>三国志 · 曹操传｜序章</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="roster.css" />
+    <script defer src="assets/prologue.js"></script>
+    <script defer src="assets/terrain.js"></script>
+    <script defer src="assets/combat.js"></script>
+    <script defer src="battle.js"></script>
+    <script defer src="prologue.js"></script>
+    <script defer src="saves.js"></script>
+    <script defer src="audio.js"></script>
+    <script defer src="roster.js"></script>
+    <script defer src="play.js"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="masthead">
+        <button class="wordmark" id="home" aria-label="返回标题画面">
+          <span class="seal" aria-hidden="true">曹</span><span>三国志 · 曹操传</span>
+        </button>
+        <div class="mast-actions">
+          <button id="save-menu">存档</button
+          ><button id="music-toggle" aria-pressed="true">声音：开</button>
+        </div>
+      </header>
+      <main id="screen"></main>
+      <footer><span>简体中文硬盘版 · 序章</span><span>本地游玩</span></footer>
+    </div>
+    <dialog id="save-dialog" aria-labelledby="save-title"></dialog>
+    <input type="file" id="import-file" accept=".json,application/json" hidden />
+    <noscript>请启用 JavaScript 后再开始游戏。</noscript>
+  </body>
+</html>
